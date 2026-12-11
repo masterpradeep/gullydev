@@ -1349,6 +1349,17 @@ a.app-title:hover h3 {
   font-weight: 530;
 }
 
+/* Space between a list, the cards after it, and a note below them. The
+   .legal-panel p rule would otherwise reset the note's top margin to 0. */
+.legal-panel > ul + .policy-grid,
+.legal-panel > ul + .legal-summary-grid {
+  margin-top: 20px;
+}
+
+.legal-panel > .note-band {
+  margin-top: 20px;
+}
+
 .contact-panel {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;

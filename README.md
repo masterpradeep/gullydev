@@ -39,3 +39,5 @@ Cloudflare:
 - Keep HSTS on (both files must be served over HTTPS with no redirect).
 
 The site must be live with these files before the app release that uses the links ships.
+
+- Images on the link pages must stay light: the logo is `assets/apps/ourinnings/icon-288.webp` (6 KB) and the favicon / home-screen icon / chat preview is `icon-192-light.png` (22 KB). `scripts/check-oi-pages.sh` fails on any image over 50 KB.

@@ -25,6 +25,13 @@ for f in "${pages[@]}"; do
     [[ "$host" =~ $allowed_hosts ]] || bad "$name: link to outside host '$host' ($url)"
   done < <(grep -oiE '(src|href|srcset|action|content)="([a-z]+:)?//[^"]*"' "$f" \
            | sed -E 's/^[a-zA-Z]+="//; s/"$//' | grep -E '//')
+  # Every local image the page loads must be light (the logo was 1.1 MB).
+  while IFS= read -r ref; do
+    img="$(cd "$(dirname "$f")" && realpath -m "${ref%%\?*}")"
+    if [ ! -f "$img" ]; then bad "$name: image '$ref' is missing"
+    elif [ "$(wc -c < "$img")" -gt 51200 ]; then bad "$name: image '$ref' is over 50 KB"
+    fi
+  done < <(grep -oiE '(src|href)="[^":]+\.(png|webp|jpe?g|svg|ico)(\?[^"]*)?"' "$f" | sed -E 's/^[a-zA-Z]+="//; s/"$//')
 done
 
 for j in .well-known/assetlinks.json .well-known/apple-app-site-association; do

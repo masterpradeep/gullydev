@@ -62,11 +62,10 @@
     <section class="legal-panel">
       <h2>Information we collect</h2>
       <div class="policy-grid">
-        <div class="policy-card"><strong>Account and identity</strong><span>QuiDit uses anonymous authentication and assigns a random user ID to your device. You may add a display name and recovery key. Email is not required to use the core app.</span></div>
-        <div class="policy-card"><strong>Game data</strong><span>Predictions, votes, rooms, tokens, leaderboard scores, results, and metadata needed to run the game.</span></div>
-        <div class="policy-card"><strong>Notifications</strong><span>If you enable push notifications, we store a push token for room and prediction alerts.</span></div>
-        <div class="policy-card"><strong>Security check</strong><span>When you sign up, a Cloudflare Turnstile check may run to stop automated abuse. Cloudflare processes technical signals such as your IP address and browser data for this.</span></div>
-        <div class="policy-card"><strong>Email (only if you give it)</strong><span>If you give us an email address, for example to verify or recover your account, we use it only to send sign-up and reset codes and service messages, through our email provider Resend.</span></div>
+        <div class="policy-card"><strong>Account and identity</strong><span>QuiDit uses anonymous sign-in and assigns a random user ID. You choose a display name. Your recovery key stays in secure storage on your device; our server keeps only a scrambled (hashed) copy so it can check the key. We do not ask for your name, email, or phone number.</span></div>
+        <div class="policy-card"><strong>Game data</strong><span>Rooms, predictions, votes, the options you back with tokens, your token balance and history, reputation, leaderboard scores, results, and when you were last active.</span></div>
+        <div class="policy-card"><strong>Notifications</strong><span>If you allow notifications, we store a device push token and platform so Google Firebase Cloud Messaging (and Apple, on iPhone) can deliver room and prediction alerts. Reminders may also be scheduled on your device.</span></div>
+        <div class="policy-card"><strong>Crash reports and usage events</strong><span>To fix bugs and improve the app, we may send crash reports and simple usage events (for example screen viewed, room created, vote cast) to Sentry. They are linked only to your random user ID, not your name or contact details.</span></div>
       </div>
     </section>
 
@@ -75,20 +74,21 @@
       <ul class="plain-list">
         <li>Run rooms, predictions, votes, tokens, settlements, and leaderboards, and restore your identity with a recovery key: necessary to provide the game under our <a href="../terms/">Terms</a>.</li>
         <li>Send notifications you turn on: your choice, which you can turn off at any time.</li>
+        <li>Find and fix crashes and understand which features are used: our legitimate interests in keeping the app working and improving it.</li>
         <li>Prevent abuse, keep the service secure, and handle support or abuse reports: our legitimate interests in running a safe, working app.</li>
         <li>Meet legal duties, such as answering data requests: legal obligation.</li>
       </ul>
-      <p class="note-band">We do not sell your personal information. We do not use your data for advertising or tracking. Tokens have no money value and are never exchanged for prizes, so we do not collect payment or delivery details.</p>
+      <p class="note-band">We do not sell your personal information. We have no ads and do not track you across other apps or websites. Tokens have no money value and are never exchanged for prizes, so we do not collect payment or delivery details.</p>
     </section>
 
     <section class="legal-panel">
       <h2>Where data is stored</h2>
-      <p>QuiDit stores local app data on your device and cloud game data with Supabase in the European Union (Ireland). The UK recognises the EU as giving adequate protection for personal data. Cloudflare, Resend, and notification services (Apple and Google) may process data in other countries under their own safeguards. Cloud traffic uses encrypted HTTPS/TLS connections.</p>
+      <p>QuiDit stores local app data on your device and cloud game data with Supabase in the European Union (Ireland). The UK recognises the EU as giving adequate protection for personal data. Sentry and notification services (Google Firebase and Apple) may process data outside the UK and EU, under the safeguards UK law requires, such as approved contract terms. Cloud traffic uses encrypted HTTPS/TLS connections.</p>
     </section>
 
     <section class="legal-panel">
       <h2>Sharing</h2>
-      <p>Your display name, predictions, votes, and results are visible to members of rooms you join. We share data only with the service providers needed to run QuiDit (Supabase, Cloudflare, Resend, and the notification services you enable), or when required by law or to protect people's safety.</p>
+      <p>Your display name, predictions, votes, and results are visible to members of rooms you join. We share data only with the service providers needed to run QuiDit (Supabase for hosting, Google Firebase and Apple for notifications, and Sentry for crash reports), or when required by law or to protect people's safety. If you share an invite through WhatsApp, WhatsApp's own terms apply.</p>
     </section>
 
     <section class="legal-panel">
@@ -105,11 +105,11 @@
       <h2>Deleting your data</h2>
       <p>You can delete your QuiDit data at any time, directly in the app.</p>
       <div class="policy-grid two">
-        <div class="policy-card"><strong>Delete account and cloud data</strong><span>In the app, open Profile, then tap Delete account and cloud data. This permanently removes your profile, rooms you own, your predictions and votes, and your recovery key from our servers. This cannot be undone.</span></div>
+        <div class="policy-card"><strong>Delete account and cloud data</strong><span>In the app, open Profile, then tap Delete account and cloud data. This straight away and permanently removes your profile, rooms you own (and everything in them), your predictions, votes, tokens, memberships, push tokens, and recovery key from our servers. This cannot be undone.</span></div>
         <div class="policy-card"><strong>Delete local data only</strong><span>In the app, open Profile, then tap Delete local data. This clears rooms, predictions, votes, and scores stored on that device.</span></div>
       </div>
       <p class="note-band">Lost access to your device? Email <a href="mailto:hello@gullydev.com">hello@gullydev.com</a> with subject <strong>QuiDit Privacy</strong> and we will delete your server data within 30 days.</p>
-      <p>Predictions and votes in shared rooms may be anonymised rather than fully removed, to preserve room results for other members. Backups are purged on their normal cycle.</p>
+      <p>Copies in our hosting provider's backups are removed on their normal cycle.</p>
     </section>
 
     <section class="legal-panel">

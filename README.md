@@ -8,3 +8,34 @@ Static GitHub Pages mockup for [gullydev.com](https://gullydev.com/).
 2. In repository settings, enable GitHub Pages from the root of the default branch.
 3. Keep `CNAME` set to `gullydev.com`.
 4. Point the domain DNS to GitHub Pages.
+
+## Our Innings links
+
+The Our Innings app shares links like `https://gullydev.com/oi/live#<code>`, `/oi/club`, `/oi/t`
+and `/oi/pass`. With the app installed, Android App Links and iOS Universal Links open the app.
+Without it, the browser shows a page that says what to do, with the store buttons.
+
+- `oi/live.html`, `oi/club.html`, `oi/t.html`, `oi/pass.html`: the fallback pages (files, so
+  `/oi/live` is served without a redirect), styled by `../styles.css` and `oi/oi.css`. No scripts,
+  no forms, no outside requests, a strict CSP, `noindex` and `no-referrer`. A link never carries a
+  join code, and a live link's code sits after `#`, so it never reaches the server.
+- `.well-known/assetlinks.json`: Android Digital Asset Links for `com.umpire.umpire_toss_counter`.
+- `.well-known/apple-app-site-association`: iOS Universal Links, `/oi/*` only.
+- `.nojekyll`: lets GitHub Pages serve `.well-known/`.
+- `scripts/check-oi-pages.sh`: offline check of all of the above. Run it before pushing.
+
+Before verification can work, the owner must replace the placeholders:
+
+- `PLAY_APP_SIGNING_SHA256_PLACEHOLDER`: Play Console › App integrity › App signing key
+  certificate, SHA-256 fingerprint.
+- `UPLOAD_KEY_SHA256_PLACEHOLDER`: the upload key certificate SHA-256 (same page).
+- `APPLE_TEAM_ID_PLACEHOLDER`: the Apple Developer Team ID.
+
+Cloudflare:
+
+- Serve `/.well-known/apple-app-site-association` with `Content-Type: application/json`
+  (a Transform rule that sets the response header; GitHub Pages sends it without a type).
+- Keep Bot Fight Mode off, so Apple's and Google's verifiers can fetch `.well-known/`.
+- Keep HSTS on (both files must be served over HTTPS with no redirect).
+
+The site must be live with these files before the app release that uses the links ships.

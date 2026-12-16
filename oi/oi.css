@@ -1,0 +1,90 @@
+/* Our Innings link pages (/oi/*). Loaded after ../styles.css. No outside requests. */
+.oi-page .nav-shell {
+  grid-template-columns: 1fr auto;
+}
+
+.oi-page .brand img {
+  border-radius: 25%;
+}
+
+.oi-main {
+  width: min(640px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 112px 0 72px;
+}
+
+.oi-card .app-title-ourinnings {
+  gap: 14px;
+}
+
+.oi-card .app-logo-ourinnings {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+}
+
+.oi-app-name {
+  margin: 0;
+  font-size: clamp(28px, 5vw, 40px);
+  line-height: 1.05;
+  font-weight: 735;
+}
+
+.oi-card h1 {
+  margin: 32px 0 0;
+  font-size: clamp(32px, 6vw, 52px);
+  line-height: 1.05;
+  font-weight: 735;
+  color: #111113;
+}
+
+.oi-steps {
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.oi-steps li {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--soft);
+  color: #3a3a3f;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.oi-steps strong {
+  display: block;
+  color: #111113;
+  font-weight: 650;
+}
+
+.oi-note {
+  margin: 22px 0 0;
+  color: #55555b;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+@media (max-width: 560px) {
+  .oi-main {
+    width: calc(100% - 32px);
+    padding-top: 96px;
+  }
+
+  .oi-card .app-logo-ourinnings {
+    width: 56px;
+    height: 56px;
+  }
+
+  .oi-steps li {
+    font-size: 17px;
+  }
+
+  .oi-page .site-footer {
+    width: calc(100% - 32px);
+  }
+}

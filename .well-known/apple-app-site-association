@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["APPLE_TEAM_ID_PLACEHOLDER.com.umpire.umpire_toss_counter"],
+        "components": [
+          { "/": "/oi/*", "comment": "Our Innings links" }
+        ]
+      }
+    ]
+  }
+}

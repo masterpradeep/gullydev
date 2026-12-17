@@ -12,6 +12,10 @@ allowed_hosts='^(gullydev\.com|apps\.apple\.com|play\.google\.com)$'
 shopt -s nullglob
 pages=("$root"/oi/*.html)
 [ ${#pages[@]} -gt 0 ] || bad "no oi/*.html pages found"
+# Every link kind the app makes has its page (OiLinkKind in the app).
+for kind in live club t pass f; do
+  [ -f "$root/oi/$kind.html" ] || bad "oi/$kind.html is missing"
+done
 
 for f in "${pages[@]}"; do
   name="oi/$(basename "$f")"

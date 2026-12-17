@@ -11,14 +11,15 @@ Static GitHub Pages mockup for [gullydev.com](https://gullydev.com/).
 
 ## Our Innings links
 
-The Our Innings app shares links like `https://gullydev.com/oi/live#<code>`, `/oi/club`, `/oi/t`
-and `/oi/pass`. With the app installed, Android App Links and iOS Universal Links open the app.
+The Our Innings app shares links like `https://gullydev.com/oi/live#<code>`, `/oi/club`, `/oi/t`,
+`/oi/pass` and `/oi/f#<share code>` (a club match day). With the app installed, Android App Links and iOS Universal Links open the app.
 Without it, the browser shows a page that says what to do, with the store buttons.
 
-- `oi/live.html`, `oi/club.html`, `oi/t.html`, `oi/pass.html`: the fallback pages (files, so
+- `oi/live.html`, `oi/club.html`, `oi/t.html`, `oi/pass.html`, `oi/f.html`: the fallback pages (files, so
   `/oi/live` is served without a redirect), styled by `../styles.css` and `oi/oi.css`. No scripts,
   no forms, no outside requests, a strict CSP, `noindex` and `no-referrer`. A link never carries a
-  join code, and a live link's code sits after `#`, so it never reaches the server.
+  join code; a live link's code and a match day's share code sit after `#`, so they never reach
+  the server (a share code grants nothing: the app shows the day only to members of that club).
 - `.well-known/assetlinks.json`: Android Digital Asset Links for `com.umpire.umpire_toss_counter`.
 - `.well-known/apple-app-site-association`: iOS Universal Links, `/oi/*` only.
 - `.nojekyll`: lets GitHub Pages serve `.well-known/`.

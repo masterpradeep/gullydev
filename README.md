@@ -47,4 +47,5 @@ Cloudflare:
 
 The site must be live with these files before the app release that uses the links ships.
 
-- Images on the link pages must stay light: the logo is `assets/apps/ourinnings/icon-288.webp` (6 KB) and the favicon / home-screen icon / chat preview is `icon-192-light.png` (22 KB). `scripts/check-oi-pages.sh` fails on any image over 50 KB.
+- Images on the link pages must stay light: the logo is `assets/apps/ourinnings/icon-288.webp` (6 KB) and the favicon / home-screen icon is `icon-192-light.png` (22 KB). `scripts/check-oi-pages.sh` fails on any image an `oi/` page loads that is over 50 KB.
+- Share previews (WhatsApp, iMessage, X, …): every `oi/` and `ourinnings/` page names the 1200×630 card `assets/apps/ourinnings/share-card-1200x630.png` as `og:image` and `twitter:image` (absolute https URL), with `og:image:width` / `og:image:height` / `og:image:alt` and `twitter:card` `summary_large_image`. The check script fails if any of that is missing or wrong, or if the card, or any `assets/apps/ourinnings/` image those pages name, is over 200 KB.

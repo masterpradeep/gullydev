@@ -47,6 +47,45 @@ for f in "${pages[@]}"; do
   done < <(grep -oiE '(src|href)="[^":]+\.(png|webp|jpe?g|svg|ico)(\?[^"]*)?"' "$f" | sed -E 's/^[a-zA-Z]+="//; s/"$//')
 done
 
+# Share previews: every Our Innings page (oi/*.html and ourinnings/) names the
+# 1200x630 share card as og:image and twitter:image, with its size and alt text.
+card_rel='assets/apps/ourinnings/share-card-1200x630.png'
+card_url="https://gullydev.com/$card_rel"
+max_img=204800  # 200 KB
+card="$root/$card_rel"
+if [ ! -f "$card" ]; then bad "$card_rel is missing"
+else
+  [ "$(wc -c < "$card")" -le "$max_img" ] || bad "$card_rel is over 200 KB"
+  python3 - "$card" <<'PY' || bad "$card_rel is not a 1200x630 PNG"
+import struct, sys
+b = open(sys.argv[1], "rb").read(24)
+ok = b[:8] == b"\x89PNG\r\n\x1a\n" and b[12:16] == b"IHDR" and struct.unpack(">II", b[16:24]) == (1200, 630)
+sys.exit(0 if ok else 1)
+PY
+fi
+share_pages=("$root"/oi/*.html "$root"/ourinnings/index.html "$root"/ourinnings/*/index.html)
+for f in "${share_pages[@]}"; do
+  name="${f#"$root"/}"
+  meta() { grep -oiE "<meta (property|name)=\"$1\" content=\"[^\"]*\"" "$f" | sed -E 's/.*content="([^"]*)"/\1/'; }
+  [ "$(meta 'og:image')" = "$card_url" ] || bad "$name: og:image is not $card_url"
+  [ "$(meta 'og:image:width')" = "1200" ] || bad "$name: og:image:width is not 1200"
+  [ "$(meta 'og:image:height')" = "630" ] || bad "$name: og:image:height is not 630"
+  [ -n "$(meta 'og:image:alt')" ] || bad "$name: og:image:alt is missing"
+  [ "$(meta 'twitter:card')" = "summary_large_image" ] || bad "$name: twitter:card is not summary_large_image"
+  [ "$(meta 'twitter:image')" = "$card_url" ] || bad "$name: twitter:image is not $card_url"
+  # Every Our Innings image the page names (src, href or a meta content) is under 200 KB.
+  while IFS= read -r ref; do
+    case "$ref" in
+      https://gullydev.com/*) img="$root/${ref#https://gullydev.com/}" ;;
+      *) img="$(cd "$(dirname "$f")" && realpath -m "$ref")" ;;
+    esac
+    if [ ! -f "$img" ]; then bad "$name: image '$ref' is missing"
+    elif [ "$(wc -c < "$img")" -gt "$max_img" ]; then bad "$name: image '$ref' is over 200 KB"
+    fi
+  done < <(grep -oiE '(src|href|content)="[^"]*assets/apps/ourinnings/[^"?]+\.(png|webp|jpe?g|svg|ico)(\?[^"]*)?"' "$f" \
+           | sed -E 's/^[a-zA-Z]+="//; s/"$//; s/\?.*$//')
+done
+
 for j in .well-known/assetlinks.json .well-known/apple-app-site-association; do
   if [ ! -f "$root/$j" ]; then bad "$j is missing"
   elif ! python3 -m json.tool "$root/$j" >/dev/null 2>&1; then bad "$j is not valid JSON"
@@ -82,5 +121,5 @@ fi
 
 [ -f "$root/.nojekyll" ] || bad ".nojekyll is missing"
 
-if [ "$fail" -eq 0 ]; then echo "OK: ${#pages[@]} oi pages and app-link files pass"; fi
+if [ "$fail" -eq 0 ]; then echo "OK: ${#pages[@]} oi pages, ${#share_pages[@]} share previews and app-link files pass"; fi
 exit "$fail"

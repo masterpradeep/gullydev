@@ -30,7 +30,8 @@ PY
 }
 
 copy; expect pass "the site as it is"
-copy; expect fail "--release while placeholders are left" --release
+copy; sed -i 's/JD86MT4778/APPLE_TEAM_ID_PLACEHOLDER/' "$tmp/s/.well-known/apple-app-site-association"
+      expect fail "--release while a placeholder is left" --release
 copy; sed -i 's/PLAY_APP_SIGNING_SHA256_PLACEHOLDER/AA:BB/; s/UPLOAD_KEY_SHA256_PLACEHOLDER/CC:DD/' "$tmp/s/.well-known/assetlinks.json"
       sed -i 's/APPLE_TEAM_ID_PLACEHOLDER/ABCDE12345/' "$tmp/s/.well-known/apple-app-site-association"
       expect pass "--release with every placeholder filled" --release
@@ -48,6 +49,12 @@ copy; inject oi/f.html '<a href="javascript:alert(1)">x</a>'; expect fail "a jav
 copy; inject oi/f.html '<iframe src="https://gullydev.com/"></iframe>'; expect fail "an iframe"
 copy; inject oi/f.html '<a href="https://evil.example/">x</a>'; expect fail "a link to another host"
 copy; rm "$tmp/s/oi/f.html"; expect fail "oi/f.html missing"
+copy; sed -i 's#share-card-1200x630\.png#icon-192-light.png#' "$tmp/s/oi/f.html"; expect fail "og:image not the share card"
+copy; sed -i '/og:image:width/d' "$tmp/s/ourinnings/index.html"; expect fail "og:image:width missing"
+copy; sed -i '/og:image:alt/d' "$tmp/s/oi/live.html"; expect fail "og:image:alt missing"
+copy; sed -i 's/summary_large_image/summary/' "$tmp/s/ourinnings/support/index.html"; expect fail "twitter:card summary"
+copy; head -c 210000 /dev/zero >> "$tmp/s/assets/apps/ourinnings/share-card-1200x630.png"; expect fail "share card over 200 KB"
+copy; inject ourinnings/index.html '<img src="../assets/apps/ourinnings/icon.png" alt="">'; expect fail "an Our Innings image over 200 KB"
 
 if [ "$fail" -eq 0 ]; then echo "OK: $n check-script cases pass"; fi
 exit "$fail"

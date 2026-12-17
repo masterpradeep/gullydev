@@ -35,9 +35,8 @@ Link file values:
 
 - `assetlinks.json`: the Play app signing key and the upload key SHA-256 fingerprints, both from
   Play Console › App integrity › App signing (filled in 17 Dec 2026).
-- `APPLE_TEAM_ID_PLACEHOLDER` in `apple-app-site-association`: still to fill in with the Apple
-  Developer Team ID (the entry is `<Team ID>.com.umpire.umpireTossCounter`, the iOS bundle id, not
-  the Android package).
+- `apple-app-site-association`: `JD86MT4778.com.umpire.umpireTossCounter` (Apple Developer Team ID
+  and the iOS bundle id, not the Android package; filled in 17 Dec 2026).
 
 Cloudflare:
 

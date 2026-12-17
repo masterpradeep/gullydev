@@ -31,13 +31,13 @@ Without it, the browser shows a page that says what to do, with the store button
 - `scripts/test-check-oi-pages.sh`: puts each bad pattern into a temporary copy of the site and
   checks that the check script fails on it.
 
-Before verification can work, the owner must replace the placeholders:
+Link file values:
 
-- `PLAY_APP_SIGNING_SHA256_PLACEHOLDER`: Play Console › App integrity › App signing key
-  certificate, SHA-256 fingerprint.
-- `UPLOAD_KEY_SHA256_PLACEHOLDER`: the upload key certificate SHA-256 (same page).
-- `APPLE_TEAM_ID_PLACEHOLDER`: the Apple Developer Team ID (the entry is
-  `<Team ID>.com.umpire.umpireTossCounter`, the iOS bundle id, not the Android package).
+- `assetlinks.json`: the Play app signing key and the upload key SHA-256 fingerprints, both from
+  Play Console › App integrity › App signing (filled in 17 Dec 2026).
+- `APPLE_TEAM_ID_PLACEHOLDER` in `apple-app-site-association`: still to fill in with the Apple
+  Developer Team ID (the entry is `<Team ID>.com.umpire.umpireTossCounter`, the iOS bundle id, not
+  the Android package).
 
 Cloudflare:
 

@@ -1,12 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.umpire.umpire_toss_counter",
       "sha256_cert_fingerprints": [
-        "PLAY_APP_SIGNING_SHA256_PLACEHOLDER",
-        "UPLOAD_KEY_SHA256_PLACEHOLDER"
+        "7D:FE:25:C8:1E:D2:0C:8A:F4:FD:4C:A8:78:3B:5E:C0:02:5E:EF:B7:DF:01:34:E7:5F:47:E8:DE:28:AA:B1:2E",
+        "59:EC:F0:09:31:37:0D:DF:62:A3:5F:EC:AB:E0:01:2D:96:40:39:A1:1A:75:07:72:3B:90:BD:A4:1E:39:D5:77"
       ]
     }
   }

@@ -23,14 +23,21 @@ Without it, the browser shows a page that says what to do, with the store button
 - `.well-known/assetlinks.json`: Android Digital Asset Links for `com.umpire.umpire_toss_counter`.
 - `.well-known/apple-app-site-association`: iOS Universal Links, `/oi/*` only.
 - `.nojekyll`: lets GitHub Pages serve `.well-known/`.
-- `scripts/check-oi-pages.sh`: offline check of all of the above. Run it before pushing.
+- `scripts/check-oi-pages.sh`: offline check of all of the above (no scripts, forms, `on…=`
+  handlers, meta refresh, iframes or outside hosts; a page for every link kind; the iOS app id
+  `<Team ID>.com.umpire.umpireTossCounter` with `/oi/*` only; the Android package
+  `com.umpire.umpire_toss_counter`). Run it before pushing. `--release` also fails while any
+  `PLACEHOLDER` is left: run that before the merge that deploys.
+- `scripts/test-check-oi-pages.sh`: puts each bad pattern into a temporary copy of the site and
+  checks that the check script fails on it.
 
 Before verification can work, the owner must replace the placeholders:
 
 - `PLAY_APP_SIGNING_SHA256_PLACEHOLDER`: Play Console › App integrity › App signing key
   certificate, SHA-256 fingerprint.
 - `UPLOAD_KEY_SHA256_PLACEHOLDER`: the upload key certificate SHA-256 (same page).
-- `APPLE_TEAM_ID_PLACEHOLDER`: the Apple Developer Team ID.
+- `APPLE_TEAM_ID_PLACEHOLDER`: the Apple Developer Team ID (the entry is
+  `<Team ID>.com.umpire.umpireTossCounter`, the iOS bundle id, not the Android package).
 
 Cloudflare:
 

@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["APPLE_TEAM_ID_PLACEHOLDER.com.umpire.umpire_toss_counter"],
+        "appIDs": ["APPLE_TEAM_ID_PLACEHOLDER.com.umpire.umpireTossCounter"],
         "components": [
           { "/": "/oi/*", "comment": "Our Innings links" }
         ]

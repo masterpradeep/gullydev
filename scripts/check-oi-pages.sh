@@ -1,8 +1,14 @@
 #!/usr/bin/env bash
 # Checks the Our Innings link pages and app-link files. No network.
-# Usage: scripts/check-oi-pages.sh [site root]   (default: the repo root)
+# Usage: scripts/check-oi-pages.sh [--release] [site root]   (default: the repo root)
+#   --release: also fail while any PLACEHOLDER is left (run it before the
+#   merge that deploys; the branch keeps the placeholders until then).
 set -u
+release=0
+if [ "${1:-}" = "--release" ]; then release=1; shift; fi
 root="${1:-$(cd "$(dirname "$0")/.." && pwd)}"
+ios_bundle='com.umpire.umpireTossCounter'
+android_package='com.umpire.umpire_toss_counter'
 fail=0
 bad() { echo "FAIL: $*"; fail=1; }
 
@@ -20,9 +26,12 @@ done
 for f in "${pages[@]}"; do
   name="oi/$(basename "$f")"
   grep -qF "$csp" "$f" || bad "$name: missing the CSP meta tag"
-  for pat in '<script' '<form' 'style=' '<style' 'http://'; do
+  for pat in '<script' '<form' 'style=' '<style' 'http://' 'javascript:' '<iframe' '<object' '<embed' '<base'; do
     grep -qiF -- "$pat" "$f" && bad "$name: contains '$pat'"
   done
+  # Event handlers (onclick=, onload=, …) and meta refresh redirects.
+  grep -qiE '[[:space:]"'"'"'/]on[a-z]+[[:space:]]*=' "$f" && bad "$name: contains an on…= handler"
+  grep -qiE '<meta[^>]+http-equiv[[:space:]]*=[[:space:]]*["'"'"']?refresh' "$f" && bad "$name: contains a meta refresh"
   # Every absolute or protocol-relative src/href must point to an allowed host.
   while IFS= read -r url; do
     host=$(printf '%s' "$url" | sed -E 's#^[a-zA-Z]*:?//([^/:?#]+).*#\1#' | tr 'A-Z' 'a-z')
@@ -43,6 +52,33 @@ for j in .well-known/assetlinks.json .well-known/apple-app-site-association; do
   elif ! python3 -m json.tool "$root/$j" >/dev/null 2>&1; then bad "$j is not valid JSON"
   fi
 done
+
+# The app ids the files name: iOS <Team ID>.<bundle id> (the Xcode project's
+# PRODUCT_BUNDLE_IDENTIFIER), Android the package; only /oi/* on iOS.
+aasa="$root/.well-known/apple-app-site-association"
+if [ -f "$aasa" ]; then
+  python3 - "$aasa" "$ios_bundle" <<'PY' || bad ".well-known/apple-app-site-association: app id or paths wrong (want <Team ID>.$ios_bundle, /oi/* only)"
+import json, re, sys
+d = json.load(open(sys.argv[1]))
+details = d["applinks"]["details"]
+ids = [i for x in details for i in x.get("appIDs", [])]
+paths = [c.get("/") for x in details for c in x.get("components", [])]
+ok = ids and all(re.fullmatch(r"[A-Z0-9_]+\." + re.escape(sys.argv[2]), i) for i in ids)
+sys.exit(0 if ok and paths == ["/oi/*"] else 1)
+PY
+fi
+al="$root/.well-known/assetlinks.json"
+if [ -f "$al" ]; then
+  python3 - "$al" "$android_package" <<'PY' || bad ".well-known/assetlinks.json: package wrong (want $android_package)"
+import json, sys
+d = json.load(open(sys.argv[1]))
+sys.exit(0 if d and all(x["target"]["package_name"] == sys.argv[2] for x in d) else 1)
+PY
+fi
+if [ "$release" -eq 1 ]; then
+  while IFS= read -r x; do bad "${x#"$root"/} still holds a PLACEHOLDER"; done \
+    < <(grep -rlI 'PLACEHOLDER' "$root/.well-known" "$root/oi" 2>/dev/null)
+fi
 
 [ -f "$root/.nojekyll" ] || bad ".nojekyll is missing"
 

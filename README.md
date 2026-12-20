@@ -55,7 +55,7 @@ The site must be live with these files before the app release that uses the link
 One link per app for every device; the page sends a phone to its store:
 
 - `https://gullydev.com/ourinnings/get/` (Our Innings): Android → Google Play, iPhone and iPad →
-  App Store, a computer stays on the page with both store buttons. The redirect is
+  App Store, a Mac → App Store, any other computer → Google Play (the page's buttons are the fallback). The redirect is
   `ourinnings/get/get.js` (a file, so the CSP allows only `script-src 'self'`); without
   JavaScript the buttons still work. Store URLs match `config/brand.yaml` in the app.
 - `https://gullydev.com/quidit/get/` (QuiDit).

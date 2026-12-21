@@ -365,3 +365,42 @@
 .g-page .g-yt { color: #fff; }
 .g-page .g-ig { color: var(--g-ink); }
 .g-page .g-get .g-qr p { color: var(--g-muted); }
+
+/* Home: both apps in full on a laptop screen without scrolling. */
+.g-home-hero { padding: 56px 0 40px; }
+.g-home-hero h1 { max-width: 980px; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.05; }
+.g-home-hero .g-lead { margin-top: 16px; font-size: 19px; }
+.g-app { min-height: 0; gap: 14px; padding: 32px 32px 0; }
+.g-app-line { font-size: 19px; }
+.g-app-art { height: 260px; overflow: hidden; align-items: flex-start; }
+.g-app-art .g-phone { width: 190px; }
+.g-app-art .g-phone + .g-phone { width: 160px; margin-top: 44px; }
+@media (max-height: 820px) and (min-width: 861px) {
+  .g-home-hero { padding: 36px 0 28px; }
+  .g-app { padding-top: 26px; }
+  .g-app-art { height: 210px; }
+}
+
+/* QR code: a small white tile beside the store buttons, not a big card. */
+.g-qr { padding: 0; border: 0; background: transparent; gap: 12px; }
+.g-qr img { width: 88px; height: 88px; padding: 6px; border-radius: 12px; background: #fff; border: 1px solid var(--g-line); }
+.g-qr p { font-size: 13px; }
+.g-qr strong { font-size: 14px; }
+.g-page .g-get .g-qr { padding-left: 24px; border-left: 1px solid rgba(255, 255, 255, 0.14); }
+.g-page .g-get .g-qr strong { color: #fff; }
+.g-page .g-get .g-qr p { color: #9097a6; }
+.g-get-actions { gap: 24px; }
+@media (max-height: 760px) and (min-width: 861px) {
+  .g-home-hero { padding: 24px 0 22px; }
+  .g-home-hero .g-eyebrow { margin-bottom: 8px; }
+  .g-home-hero h1 { font-size: 40px; }
+  .g-home-hero .g-lead { margin-top: 10px; font-size: 17px; }
+  .g-app { gap: 10px; padding: 22px 28px 0; }
+  .g-app-line { font-size: 17px; }
+  .g-app-art { height: 160px; }
+}
+@media (max-width: 860px) {
+  .g-app-art { height: 220px; }
+  .g-app-art .g-phone { width: 160px; }
+  .g-app-art .g-phone + .g-phone { width: 135px; margin-top: 36px; }
+}

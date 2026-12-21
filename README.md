@@ -18,10 +18,12 @@ Every page shares one header, one footer and one Get the app button (approved mo
 - Pages: `index.html` (Home), `ourinnings/` and `quidit/` (product pages, with `#features`,
   `#videos` / `#how` and `#get`), `ourinnings/support/` and `quidit/support/` (Help: search, topics,
   questions with ids such as `#new-phone`; `#delete-account` stays, the stores link to it),
-  `legal/` (Privacy and Terms, `#company`, `#security`), `support/` and `privacy/` (pick an app).
+  `legal/` (Privacy and Terms: both apps' documents, then `#company` with who is responsible, your rights and `#security`), `support/` and `privacy/` (pick an app).
 - The four policies (`*/privacy/`, `*/terms/`) keep their text and `styles.css`; only the header and
   footer are the shared ones.
-- The header and footer are the same HTML on every page: change them on all pages together.
+- The header and footer are the same HTML on every page: change them on all pages together. The
+  footer is one row (GullyDev, Our Innings, QuiDit, Help, Privacy and Terms, Contact, YouTube,
+  Instagram) and the company line the law asks for (name, where registered, number, office).
 - Not changed by this: `oi/*`, `.well-known/*`, `ourinnings/get/`, `quidit/get/` and
   `quidit/turnstile/`, which keep `styles.css`.
 - Images: `qr-get.svg` (QR codes for the two get links), `quidit/icon-192.png`,

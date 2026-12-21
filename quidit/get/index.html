@@ -47,14 +47,13 @@
     var FALLBACK = '../';                // QuiDit marketing page for desktop / unknown
 
     var ua = navigator.userAgent || navigator.vendor || '';
-    var isIOS = /iphone|ipad|ipod/i.test(ua) ||
-                // iPadOS 13+ reports as Mac; disambiguate by touch support.
-                (/macintosh/i.test(ua) && 'ontouchend' in document);
     var isAndroid = /android/i.test(ua);
+    // iPhone, iPad and Mac all go to the App Store (iPadOS 13+ says "Macintosh").
+    var isApple = /iphone|ipad|ipod|macintosh|mac os x/i.test(ua) && !isAndroid;
 
     var target;
     if (isAndroid && PLAY_STORE) target = PLAY_STORE;
-    else if (isIOS) target = APP_STORE;
+    else if (isApple) target = APP_STORE;
     else if (isAndroid) target = FALLBACK;   // Android but no Play link yet → marketing
     else if (PLAY_STORE) target = PLAY_STORE;
     else target = APP_STORE || FALLBACK;

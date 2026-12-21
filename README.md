@@ -76,4 +76,5 @@ One link per app for every device; the page sends a phone to its store:
   App Store, a Mac → App Store, any other computer → Google Play (the page's buttons are the fallback). The redirect is
   `ourinnings/get/get.js` (a file, so the CSP allows only `script-src 'self'`); without
   JavaScript the buttons still work. Store URLs match `config/brand.yaml` in the app.
-- `https://gullydev.com/quidit/get/` (QuiDit).
+- `https://gullydev.com/quidit/get/` (QuiDit): the same rules; Android → Google Play, iPhone, iPad and
+  Mac → App Store, any other computer → Google Play.

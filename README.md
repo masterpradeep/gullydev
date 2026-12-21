@@ -1,6 +1,6 @@
 # GullyDev
 
-Static GitHub Pages mockup for [gullydev.com](https://gullydev.com/).
+Static GitHub Pages site for [gullydev.com](https://gullydev.com/).
 
 ## Publish
 
@@ -8,6 +8,24 @@ Static GitHub Pages mockup for [gullydev.com](https://gullydev.com/).
 2. In repository settings, enable GitHub Pages from the root of the default branch.
 3. Keep `CNAME` set to `gullydev.com`.
 4. Point the domain DNS to GitHub Pages.
+
+## Site pages
+
+Every page shares one header, one footer and one Get the app button (approved mockup, Dec 2026):
+
+- `site.css` and `site.js`: the shared look (classes start with `g-`) and the phone menu, Help search
+  and question links. Bump `?v=` on both links when they change, so browsers don't keep an old copy.
+- Pages: `index.html` (Home), `ourinnings/` and `quidit/` (product pages, with `#features`,
+  `#videos` / `#how` and `#get`), `ourinnings/support/` and `quidit/support/` (Help: search, topics,
+  questions with ids such as `#new-phone`; `#delete-account` stays, the stores link to it),
+  `legal/` (Privacy and Terms, `#company`, `#security`), `support/` and `privacy/` (pick an app).
+- The four policies (`*/privacy/`, `*/terms/`) keep their text and `styles.css`; only the header and
+  footer are the shared ones.
+- The header and footer are the same HTML on every page: change them on all pages together.
+- Not changed by this: `oi/*`, `.well-known/*`, `ourinnings/get/`, `quidit/get/` and
+  `quidit/turnstile/`, which keep `styles.css`.
+- Images: `qr-get.svg` (QR codes for the two get links), `quidit/icon-192.png`,
+  `quidit/start.webp` and `ourinnings/home.webp` are light copies for the pages.
 
 ## Our Innings links
 

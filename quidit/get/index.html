@@ -59,14 +59,15 @@
     else if (PLAY_STORE) target = PLAY_STORE;
     else target = APP_STORE || FALLBACK;
 
-    // Preserve any ?join=CODE the app appended, for future deep-link use.
-    var params = window.location.search || '';
+    // Never pass this page's query on: Facebook and Instagram add ?fbclid=…,
+    // and "details?id=…?fbclid=…" is a broken Google Play link. The stores
+    // ignore extra parameters anyway.
 
     var cta = document.getElementById('cta');
-    if (cta) cta.setAttribute('href', target + params);
+    if (cta) cta.setAttribute('href', target);
     // Small delay so the page paints before navigating (nicer on slow links).
     window.setTimeout(function () {
-      window.location.replace(target + params);
+      window.location.replace(target);
     }, 400);
   </script>
 </body>

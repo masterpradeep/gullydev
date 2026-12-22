@@ -44,7 +44,7 @@
           </span>
           <h1>Our Innings Privacy Policy</h1>
         </div>
-        <p class="updated">Last updated: December 16, 2026</p>
+        <p class="updated">Last updated: December 22, 2026</p>
         <div class="legal-meta-row">
           <span class="legal-meta">No ads</span>
           <span class="legal-meta">No analytics SDKs</span>
@@ -54,7 +54,7 @@
       </div>
       <aside class="legal-hero-card">
         <h2>Privacy at a glance</h2>
-        <p>Our Innings is offline-first. Toss, counter, and solo scoring stay on your device. You sign in with Google or Apple only to use clubs, Go Live, or handover. No ads, no analytics, and your data is never sold.</p>
+        <p>Our Innings is offline-first. Toss, counter, and solo scoring stay on your device. You sign in with Google or Apple only to use clubs, tournaments, live matches, or handover. Match alerts are optional and off until you turn them on. No ads, no analytics, and your data is never sold.</p>
         <nav class="legal-nav-strip" aria-label="Related Our Innings pages">
           <a href="../terms/">Terms</a>
           <a href="../support/">Support</a>
@@ -83,13 +83,15 @@
 
     <section class="legal-panel">
       <h2>Optional cloud features</h2>
-      <p>Clubs, publishing a live match (Go Live), and match handover need an account. You create one by signing in with Google or Apple; there is no separate password. Following a live match does not need an account. When you use these features, Our Innings sends only the data needed over HTTPS to backend infrastructure.</p>
+      <p>Clubs, tournaments, publishing a live match (Go Live), following a live match, and match handover need an account. You create one by signing in with Google or Apple; there is no separate password. When you use these features, Our Innings sends only the data needed over HTTPS to backend infrastructure.</p>
       <ul class="plain-list">
         <li><strong>Account:</strong> an account identifier, the sign-in provider (Google or Apple), and the email address the provider shares with us. With Apple you can choose Hide My Email, and we then receive a private relay address instead.</li>
-        <li><strong>Cricket data:</strong> club names, team names, player names, rosters, scores, match state, and live score snapshots.</li>
+        <li><strong>Cricket data:</strong> club names, team names, player names, rosters, scores, match state, live score snapshots, and tournaments (their teams, fixtures, results, and tables).</li>
+        <li><strong>Match days:</strong> the date, name, and place of a match day, the teams, and each member's answer (Yes, Maybe, or No) with an optional note. Members of the club can see the answers and teams. A note you write can be read only by you and the club's admins and scorers. Match days are deleted 120 days after they start.</li>
         <li><strong>Club members:</strong> when you join a club, your role, your in-app nickname, and the roster player you are linked to (if any) are visible to members of that club. Your email is not shown to them.</li>
-        <li><strong>Live matches:</strong> when a scorer publishes a live match, its team names, player names, and scores can be seen by anyone who has the live match code, without an account.</li>
+        <li><strong>Live matches:</strong> when a scorer publishes a live match, its team names, player names, and scores can be seen by anyone who is signed in and has the live match code.</li>
         <li><strong>Codes:</strong> join, live match, and handover codes used for access control.</li>
+        <li id="match-alerts"><strong>Match alerts (optional):</strong> if you turn on match alerts, we store a notification token for your device with your account and use it to send you match day and tournament alerts. We remove the token when you turn alerts off, sign out or delete your account. If you turn alerts off or sign out while offline, this finishes once you are back online: alerts stop when you next open the app, and our copy of the token goes when you next sign in or when we next try to use it. Alerts can include team, club, tournament and match day names and match results, and can appear on your lock screen. If someone sends a second scorecard for a match, the tournament organiser's alert includes that person's name. We delete the text of alerts after about 7 days.</li>
       </ul>
       <p class="note-band">We use your account email only to sign you in, keep your club and role on a new phone, and answer requests you send us. We do not send marketing email. Solo scoring, toss, and counter work offline without an account.</p>
     </section>
@@ -105,7 +107,8 @@
     <section class="legal-panel">
       <h2>Why we use your data (lawful bases)</h2>
       <ul class="plain-list">
-        <li><strong>To provide the features you ask for</strong> (sign-in, clubs, Go Live, handover): necessary to perform our agreement with you (our Terms).</li>
+        <li><strong>To provide the features you ask for</strong> (sign-in, clubs, tournaments, live matches, handover): necessary to perform our agreement with you (our Terms).</li>
+        <li><strong>Match alerts</strong>: your consent, which you can withdraw at any time by turning off <strong>Match reminders</strong> in Settings.</li>
         <li><strong>To keep the service secure, prevent and investigate misuse or hacking, and handle abuse reports and support requests</strong>: our legitimate interests in running a safe, working app. Where needed, we may share relevant information with the police or other authorities.</li>
         <li><strong>To meet legal duties</strong>, such as answering data requests or lawful demands: legal obligation.</li>
         <li><strong>Club data</strong>: the club decides its lawful basis, as the controller.</li>
@@ -133,6 +136,7 @@
       <ul class="plain-list">
         <li><strong>Photos:</strong> optional, only when you choose a custom toss coin image.</li>
         <li><strong>Network:</strong> optional, for sign-in, club sync, live follow, and handover.</li>
+        <li><strong>Notifications:</strong> optional, for match reminders and match alerts.</li>
         <li><strong>Keep screen on:</strong> used while scoring or counting during a match.</li>
       </ul>
     </section>
@@ -140,6 +144,7 @@
     <section class="legal-panel">
       <h2>Sharing, retention, and deletion</h2>
       <p>Cloud hosting is provided by our cloud hosting provider in the EU (Ireland), which acts only on our instructions as our processor. A list of our service providers is available on request. Google and Apple handle sign-in under their own privacy policies, and may also process standard install, crash, and store metadata.</p>
+      <p>Match alerts are delivered through Google's Firebase Cloud Messaging and, on iPhone, Apple's push notification service. They receive a notification token, the text of the alert and the id of the page it opens, and Google also receives an app installation id and basic app and device details. They may process these outside the UK and EU under their own safeguards. This happens only if you turn on match alerts.</p>
       <ul class="plain-list">
         <li>Local data stays until you reset it, delete matches, or uninstall Our Innings.</li>
         <li>Club cloud data remains while the club exists. Admins can disband a club to delete club cloud data.</li>

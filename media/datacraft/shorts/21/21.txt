@@ -1,0 +1,38 @@
+# Short 21: I work all year! (from film 11b, "MapReduce Word Count")
+
+## YouTube (`DataCraft-short-21-youtube.mp4`)
+Title:
+```
+MapReduce word count: what is in Gaju's diary? 🐘
+```
+Description:
+```
+Full film: MapReduce Word Count in the terminal: Hadoop Streaming demo (Ep 11b)
+
+Gaju says he works all year. So we count every word in his diary.
+
+Map writes a 1 for every word. Hadoop brings the same words together. Reduce adds the ones.
+The numbers are from a real run: 365 days, 2,213 words. (The diary is invented.)
+
+Tap the link on this Short to watch it.
+
+#mapreduce #hadoop #python #shorts
+```
+Related video: `MapReduce Word Count in the terminal: Hadoop Streaming demo (Ep 11b)`
+
+## Instagram (`DataCraft-short-21-instagram.mp4`)
+Caption:
+```
+He says he works all year. We counted. 🐘
+
+Map writes a 1 for every word.
+Hadoop brings the same words together.
+Reduce adds them up: samosa 994, work 1.
+
+Which word comes most often in your diary? 👇
+Full story: link in bio.
+
+#mapreduce #hadoop #python #bigdata #learndata #techhumor
+```
+
+Pinned comment (both): `Which word would win in your diary? Be honest! 📖`

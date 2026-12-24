@@ -1,0 +1,35 @@
+# Short 6: Who has my selfie? (from film 05, "Data Warehouse vs Data Lake")
+
+## YouTube (`DataCraft-short-06-youtube.mp4`)
+Title:
+```
+Data warehouse vs data lake: who has my selfie? 🤳
+```
+Description:
+```
+Full film: Data Warehouse vs Data Lake: a tidy cat and a messy otter (Ep 5). Tap the link on this Short.
+
+The tidy cat has clean tables. The messy otter keeps everything. Who has Gaju's selfie?
+
+Data warehouse: cleaned data in tables, ready for fast reports.
+Data lake: all kinds of raw data, just as it came.
+
+#datawarehouse #datalake #dataengineering #shorts
+```
+Related video: `Data Warehouse vs Data Lake: a tidy cat and a messy otter (Ep 5)`
+
+## Instagram (`DataCraft-short-06-instagram.mp4`)
+Caption:
+```
+Who has Gaju's selfie? 🤳
+
+A: the tidy cat (data warehouse, clean tables)
+B: the messy otter (data lake, keeps everything)
+
+Is your desk a warehouse or a lake? 👇
+Full story: link in bio.
+
+#datawarehouse #datalake #dataengineering #bigdata #learndata #techhumor
+```
+
+Pinned comment (both): `Is your desk a warehouse or a lake? 😂`

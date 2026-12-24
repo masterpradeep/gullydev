@@ -1,0 +1,38 @@
+# Short 22: What's in her mouth?! (from film 12, "What is Apache Spark?")
+
+## YouTube (`DataCraft-short-22-youtube.mp4`)
+Title:
+```
+Why is Apache Spark so fast? Look at her cheeks 🐿️
+```
+Description:
+```
+Full film: What is Apache Spark? The tortoise vs the squirrel (Ep 12)
+
+Zippy answers ten questions while Uncle Map is still on question two. Her legs, or her cheeks?
+
+Spark can keep data in memory, so it doesn't read it from the slow disk again and again.
+In a test by the team that made Spark (2010), Hadoop needed 127 seconds for every round. Spark needed 174 seconds for the first round, and then 6 seconds for each later one.
+
+Tap the link on this Short to watch it.
+
+#apachespark #hadoop #dataengineering #shorts
+```
+Related video: `What is Apache Spark? The tortoise vs the squirrel (Ep 12)`
+
+## Instagram (`DataCraft-short-22-instagram.mp4`)
+Caption:
+```
+What is in her mouth?! 🐿️
+
+Zippy is Apache Spark: she can keep data in memory, so she skips the slow disk.
+Uncle Map walks to the disk for every question.
+Just don't ask her to say cheese.
+
+What do you keep in your cheeks? 👇
+Full story: link in bio.
+
+#apachespark #hadoop #dataengineering #bigdata #learndata #techhumor
+```
+
+Pinned comment (both): `Her legs, or her cheeks: what did you say? 🐿️`

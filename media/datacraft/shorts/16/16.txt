@@ -1,0 +1,38 @@
+# Short 16: Nani forgot everything! (from film 10a, "fsimage and edits")
+
+## YouTube (`DataCraft-short-16-youtube.mp4`)
+Title:
+```
+fsimage and edits: Nani forgot everything! 🧠
+```
+Description:
+```
+Full film: fsimage and edits: how the NameNode remembers everything (Ep 10a)
+
+The NameNode restarts, and her memory is empty. What brings her list back?
+
+fsimage: a photo of the whole list of files.
+edits: a diary of every change after that photo.
+At the start, the NameNode reads the fsimage and then applies the edits.
+
+Tap the link on this Short to watch the full film.
+
+#hadoop #hdfs #dataengineering #shorts
+```
+Related video: `fsimage and edits: how the NameNode remembers everything (Ep 10a)`
+
+## Instagram (`DataCraft-short-16-instagram.mp4`)
+Caption:
+```
+Nani forgot everything... 🧠
+
+Nine sweets in the photo. Three came. Five went. How many are left?
+The photo is the fsimage. The diary is the edits. That is how the NameNode gets its list back.
+
+Did you see who ate the five? Tell me the second 👇
+Full story: link in bio.
+
+#hadoop #hdfs #bigdata #dataengineering #learndata #techhumor
+```
+
+Pinned comment (both): `When did you see the crumbs on his face? Be honest 🍬`

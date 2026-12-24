@@ -1,0 +1,37 @@
+# Short 17: Her head is full! (from film 10b, "HDFS Federation")
+
+## YouTube (`DataCraft-short-17-youtube.mp4`)
+Title:
+```
+HDFS Federation: one more song, and her head pops! 🎈
+```
+Description:
+```
+Full film: HDFS Federation explained: Nani's head is full (Ep 10b)
+
+One NameNode keeps the whole list of files in memory. What do you do when it is full?
+
+HDFS Federation: several independent NameNodes. Each one has its own part of the list, and they all store their blocks on the same DataNodes.
+A copy of the full list does not help: the copy is just as full.
+
+Tap the link on this Short to watch the full film.
+
+#hadoop #hdfs #dataengineering #shorts
+```
+Related video: `HDFS Federation explained: Nani's head is full (Ep 10b)`
+
+## Instagram (`DataCraft-short-17-instagram.mp4`)
+Caption:
+```
+One more song, and her head pops! 🎈
+
+Copy the list for her sister, or cut it in two?
+Two NameNodes, two lists: that is HDFS Federation.
+
+And the Samosa Song: is it food, or is it music? 👇
+Full story: link in bio.
+
+#hadoop #hdfs #bigdata #dataengineering #learndata #techhumor
+```
+
+Pinned comment (both): `The Samosa Song: food or music? Nani and her sister are still arguing 🥟🎵`

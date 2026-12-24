@@ -1,0 +1,36 @@
+# Short 20: Stuck at 3%! (from film 11a, "MapReduce Architecture")
+
+## YouTube (`DataCraft-short-20-youtube.mp4`)
+Title:
+```
+MapReduce: what if one worker is very slow? 🐘
+```
+Description:
+```
+Full film: MapReduce Architecture step by step: mapper, shuffle, reducer (Ep 11a)
+
+Three workers are ready. Gaju is at 3%, because he gives every samosa a name. Does everybody wait?
+
+Hadoop starts a second copy of a very slow task on another computer, and takes the first one that finishes. This is called speculative execution.
+
+Tap the link on this Short to watch it.
+
+#mapreduce #hadoop #dataengineering #shorts
+```
+Related video: `MapReduce Architecture step by step: mapper, shuffle, reducer (Ep 11a)`
+
+## Instagram (`DataCraft-short-20-instagram.mp4`)
+Caption:
+```
+Three workers at 100%. Gaju at 3%, because every samosa gets a name. 🐘
+
+Hadoop doesn't wait: it gives a copy of the slow task to another computer, and the first one to finish wins.
+In interviews, say: speculative execution.
+
+What is the name of samosa number four? 👇
+Full story: link in bio.
+
+#mapreduce #hadoop #dataengineering #bigdata #learndata #techhumor
+```
+
+Pinned comment (both): `Give samosa number five a name! 🥟`

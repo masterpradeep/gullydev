@@ -1,0 +1,36 @@
+# Short 9: 1,000 orders. Again?! (from film 07, "Full Load vs Incremental Load")
+
+## YouTube (`DataCraft-short-09-youtube.mp4`)
+Title:
+```
+Incremental load: copy 1,000 orders, or only 10? 😅
+```
+Description:
+```
+Full film: Full Load vs Incremental Load: copy it all every night? (Ep 7). Tap the link on this Short.
+
+1,000 orders, but only 10 are new. What do you copy tonight?
+A: all of them. That is a full load.
+B: only what is new or changed. That is an incremental load.
+
+And no, Chikki did not get a copy.
+
+#dataengineering #etl #bigdata #shorts
+```
+Related video: `Full Load vs Incremental Load: copy it all every night? (Ep 7)`
+
+## Instagram (`DataCraft-short-09-instagram.mp4`)
+Caption:
+```
+1,000 orders, but only 10 are new. 😅
+
+A: copy all of them (full load)
+B: copy only what is new or changed (incremental load)
+
+What would you do tonight? A or B? 👇
+Full story: link in bio.
+
+#dataengineering #etl #bigdata #datascience #learndata #techhumor
+```
+
+Pinned comment (both): `A or B? And who saves Chikki? 😂`

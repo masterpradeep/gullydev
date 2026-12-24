@@ -1,0 +1,37 @@
+# Short 18: A goat ate my number! (from film 10c, "Hadoop 3 Erasure Coding")
+
+## YouTube (`DataCraft-short-18-youtube.mp4`)
+Title:
+```
+Erasure coding: a goat ate my number! 🐐
+```
+Description:
+```
+Full film: Hadoop 3 Erasure Coding: lose 3 copies, keep everything (Ep 10c)
+
+4 + ? = 9. A goat ate the number in the middle. Can you bring it back?
+
+Erasure coding stores small extra pieces, made with sums, instead of full copies. When a piece is lost, it is calculated again.
+In Hadoop 3, RS-6-3 needs 50% extra space. Three full copies need 200%.
+
+Tap the link on this Short to watch the full film.
+
+#hadoop #erasurecoding #dataengineering #shorts
+```
+Related video: `Hadoop 3 Erasure Coding: lose 3 copies, keep everything (Ep 10c)`
+
+## Instagram (`DataCraft-short-18-instagram.mp4`)
+Caption:
+```
+A goat ate my number! 🐐
+
+4 + ? = 9. Did you find it before the time was up?
+You brought lost data back without a copy. That is erasure coding.
+
+What should we call the goat? 👇
+Full story: link in bio.
+
+#hadoop #erasurecoding #bigdata #dataengineering #learndata #techhumor
+```
+
+Pinned comment (both): `The goat has a hat and glasses now. What is his name? 🐐🎓`

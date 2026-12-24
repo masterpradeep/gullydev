@@ -1,0 +1,39 @@
+# Short 15: The boss is asleep! (from film 10, "NameNode High Availability")
+
+## YouTube (`DataCraft-short-15-youtube.mp4`)
+Title:
+```
+High availability: the boss sleeps, who takes over? 😴
+```
+Description:
+```
+Full film: NameNode High Availability: what if Nani falls asleep? (Ep 10). Tap the link on this Short.
+
+Nani is asleep, and everybody waits. Who takes over?
+
+High availability in Hadoop: one NameNode works, a second one is ready. The second one follows every change, so it can take over quickly.
+
+And Nani Three? Nice try, Gaju.
+
+#hadoop #hdfs #dataengineering #shorts
+```
+Related video: `NameNode High Availability: what if Nani falls asleep? (Ep 10)`
+
+## Instagram (`DataCraft-short-15-instagram.mp4`)
+Caption:
+```
+The boss is asleep, and everybody waits. 😴
+
+Who takes over?
+A: Gaju
+B: her sister, who listened all the time
+
+One works, one is ready: that is high availability.
+
+Who takes over when you fall asleep? 👇
+Full story: link in bio.
+
+#hadoop #hdfs #dataengineering #bigdata #learndata #techhumor
+```
+
+Pinned comment (both): `Who takes over when you fall asleep? 😂`

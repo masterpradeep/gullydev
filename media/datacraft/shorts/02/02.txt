@@ -1,0 +1,35 @@
+# Short 2: Gaju's job interview (from film 01, "What is Big Data?")
+
+## YouTube (`DataCraft-short-02-youtube.mp4`)
+Title:
+```
+What is Big Data? Gaju's job interview 😂
+```
+Description:
+```
+Full film: What is Big Data? Explained with a chai stall (Ep 1). Tap the link on this Short.
+
+Interview question: what is Big Data?
+Gaju's answer: normal data that ate too many samosas.
+The real answer: data that is too much, too mixed, or too fast for our usual tools.
+
+Would you hire Gaju?
+
+#bigdata #dataengineering #interviewquestions #shorts
+```
+Related video: `What is Big Data? Explained with a chai stall (Ep 1)`
+
+## Instagram (`DataCraft-short-02-instagram.mp4`)
+Caption:
+```
+Gaju went to a job interview... 😂
+
+What is Big Data? Data that is too much, too mixed, or too fast for our usual tools.
+
+Would you hire Gaju? Yes or no 👇
+Full story: link in bio.
+
+#bigdata #dataengineering #interviewquestions #datascience #learndata #techhumor
+```
+
+Pinned comment (both): `Would you hire Gaju? Yes or no 😂`

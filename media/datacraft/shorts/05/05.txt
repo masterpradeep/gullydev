@@ -1,0 +1,37 @@
+# Short 5: Who stole my customers? (from film 03, "The 4 Types of Data Analytics")
+
+## YouTube (`DataCraft-short-05-youtube.mp4`)
+Title:
+```
+Data analytics: who stole my customers? 🕵️
+```
+Description:
+```
+Full film: The 4 Types of Data Analytics: who stole my customers? (Ep 3). Tap the link on this Short.
+
+82 cups at three o'clock. Only 8 at four. Who did it? The clue is there from the first second.
+
+Descriptive analytics: what happened?
+Diagnostic analytics: why did it happen?
+Predictive analytics: what is likely to happen next?
+Prescriptive analytics: what should we do?
+
+#dataanalytics #dataengineering #shorts
+```
+Related video: `The 4 Types of Data Analytics: who stole my customers? (Ep 3)`
+
+## Instagram (`DataCraft-short-05-instagram.mp4`)
+Caption:
+```
+Somebody stole my customers... 🕵️
+
+82 cups at three o'clock. Only 8 at four. Did you see the clue?
+Asking "why did it happen?" is called diagnostic analytics.
+
+When did you find the thief? Tell me the second 👇
+Full story: link in bio.
+
+#dataanalytics #dataanalyst #dataengineering #datascience #learndata #techhumor
+```
+
+Pinned comment (both): `Did you see the clue before Gaju woke up? Be honest 🕵️`

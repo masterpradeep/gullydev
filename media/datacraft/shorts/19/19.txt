@@ -1,0 +1,38 @@
+# Short 19: 300 votes, one tortoise (from film 11, "What is MapReduce?")
+
+## YouTube (`DataCraft-short-19-youtube.mp4`)
+Title:
+```
+What is MapReduce? 300 votes, one slow tortoise 🐢
+```
+Description:
+```
+Full film: What is MapReduce? 300 votes and no dinner (Ep 11)
+
+Uncle Map counts 300 votes alone. Three friends count 100 each. Who eats dinner today?
+
+Map: everyone works on a part of the data at the same time.
+Shuffle: the same words come together.
+Reduce: add them, and you have one answer.
+
+Tap the link on this Short to watch the full film.
+
+#mapreduce #hadoop #dataengineering #shorts
+```
+Related video: `What is MapReduce? 300 votes and no dinner (Ep 11)`
+
+## Instagram (`DataCraft-short-19-instagram.mp4`)
+Caption:
+```
+Vote number 1... 🐢
+
+300 votes, and he counts alone. Three friends are faster: everyone counts a part, then you add. That is MapReduce.
+Biryani or pizza: did you add it up in time?
+
+What gets your vote? 👇
+Full story: link in bio.
+
+#mapreduce #hadoop #bigdata #dataengineering #learndata #techhumor
+```
+
+Pinned comment (both): `Biryani or pizza? Vote here. Uncle Map will count it by next year 🐢`
